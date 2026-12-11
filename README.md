@@ -2,7 +2,7 @@
 
 Benchmark code, frozen configurations and a ready-to-run demonstration for the article
 
-> N. Deniz, P. Nazate-Burgos, L. Fu, M. Torres-Torriti and F. Auat Cheein, "Comparing six LiDAR-based simultaneous localisation and mapping approaches on public orchard datasets to assess the feasibility of GNSS-free autonomous machinery", *Precision Agriculture* (under revision; the link will be added on publication).
+> N. Deniz, P. Nazate-Burgos, L. Fu, M. Torres-Torriti and F. Auat Cheein, "Comparing six LiDAR-based simultaneous localisation and mapping approaches on public orchard datasets to assess the feasibility of GNSS-free autonomous machinery", *Precision Agriculture* (in press), https://doi.org/10.1007/s11119-026-10485-9.
 
 Six open-source LiDAR SLAM methods (hdl Graph SLAM, LeGO-LOAM, A-LOAM, DLO, KISS-ICP and SLAMesh) were run with a scripted protocol on two orchard datasets (CitrusFarm and Pullally), using LiDAR data only, in ROS 1 Melodic with one Docker image per method. This repository holds the code, the configurations and a one-command demo that runs all six methods on one CitrusFarm sequence and scores them as in the paper.
 

@@ -42,9 +42,9 @@ preferred-citation:
   type: article
   title: "Comparing six LiDAR-based simultaneous localisation and mapping approaches on public orchard datasets to assess the feasibility of GNSS-free autonomous machinery"
   journal: "Precision Agriculture"
-  # TODO after acceptance: year, volume, start (article number) and the article DOI, e.g.
-  # year: 2027
-  # doi: "10.1007/sXXXXX-XXX-XXXXX-X"
+  status: in-press
+  doi: "10.1007/s11119-026-10485-9"
+  # TODO on publication: remove status, add year, volume and start (article number)
   authors:
     - given-names: "Nestor"
       family-names: "Deniz"
